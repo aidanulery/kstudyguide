@@ -1,6 +1,6 @@
 # Climate politics classroom
 
-An interactive study site for POL-UA 993, The Politics of Climate Change (Fall 2026). It has 20 structured lessons across 7 units, 198 flashcards, a randomized mock final and 8 essay prompts with answer outlines.
+An interactive study classroom for POL-UA 993, The Politics of Climate Change (Fall 2026), built in the same style as the Political Theory and Political Economy classrooms. It opens on a colour-coded course timeline with progress rings. Each of the 20 topics has a multi-part full lesson with check-yourself questions, a summary with highlighted lines to copy, study cards, memory hooks, flashcards, a quiz and notes. Study modes: lightning round, timed mock final, essay practice with checklists, comparison tables, a notebook, and XP levels with badges.
 
 Everything is in one file, `index.html`. There is no build step and nothing to install. Progress is saved in each visitor's own browser.
 
